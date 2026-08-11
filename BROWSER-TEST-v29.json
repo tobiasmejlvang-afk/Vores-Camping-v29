@@ -1,0 +1,14 @@
+{
+  "version": 29,
+  "date": "2026-08-11",
+  "local_server": {
+    "url": "http://127.0.0.1:8765/",
+    "http_status": 200
+  },
+  "automated_chromium": {
+    "status": "blocked_by_environment",
+    "error": "net::ERR_BLOCKED_BY_ADMINISTRATOR",
+    "note": "Browser policy in the build sandbox prevented page navigation; this is not recorded as an app pass or app failure."
+  },
+  "recommended_device_check": "Samsung Galaxy Tab S8 Ultra landscape"
+}

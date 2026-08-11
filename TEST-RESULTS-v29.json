@@ -1,0 +1,218 @@
+{
+  "version": 29,
+  "passed": 42,
+  "total": 42,
+  "failed": [],
+  "checks": [
+    {
+      "name": "app.js syntaks",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "maps.js syntaks",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "ors.js syntaks",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "manifest.webmanifest JSON",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "resources/ors-v29-api-limits.json JSON",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "resources/ors-v29-endpoints.json JSON",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "resources/ors-v29-profiles.json JSON",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "resources/ors-v29-poi-categories-camping.json JSON",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "App version 29",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MapLibre 5.24.0 pinned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "OpenFreeMap stack",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "OpenStreetMap stack",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "OpenRouteService stack",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HeiGIT ORS endpoint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ORS v29",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Tablet S8 Ultra media query",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Overblik full / øvrige mini",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mini rail 60px tablet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Standard inline SVG navigation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ikon-upload fjernet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Gamle design-v28 assets fjernet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Gamle Ferie Vagt v28 assets fjernet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Grafik assets/brand-v29/app-logo-v29.webp",
+      "ok": true,
+      "detail": "(996, 1400)"
+    },
+    {
+      "name": "Grafik assets/brand-v29/app-icon-v29.webp",
+      "ok": true,
+      "detail": "(1024, 1024)"
+    },
+    {
+      "name": "Grafik assets/icon-192.png",
+      "ok": true,
+      "detail": "(192, 192)"
+    },
+    {
+      "name": "Grafik assets/icon-512.png",
+      "ok": true,
+      "detail": "(512, 512)"
+    },
+    {
+      "name": "Manifest v29",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "20 Ferie Vagten v29 assets",
+      "ok": true,
+      "detail": "20 filer"
+    },
+    {
+      "name": "Ferie Vagten bruges i app",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Standard markør marker-visited.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Standard markør marker-wish.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Standard markør route-start.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Standard markør route-via.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Standard markør route-end.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ORS referencepakke byte-for-byte",
+      "ok": true,
+      "detail": "53 filer"
+    },
+    {
+      "name": "ORS reference ZIP integritet",
+      "ok": true,
+      "detail": "75 entries"
+    },
+    {
+      "name": "Alle statiske asset-referencer findes",
+      "ok": true,
+      "detail": "30 referencer"
+    },
+    {
+      "name": "V29 kortguide findes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V29 ORS-guide findes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ingen stale v28 runtime-referencer",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "CSS brace balance",
+      "ok": true,
+      "detail": "797 / 797"
+    },
+    {
+      "name": "ORS unit test",
+      "ok": true,
+      "detail": "12/12"
+    }
+  ]
+}

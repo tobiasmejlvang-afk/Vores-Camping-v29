@@ -1,0 +1,69 @@
+{
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "name": "version",
+      "ok": true,
+      "detail": "29.0"
+    },
+    {
+      "name": "routing endpoint",
+      "ok": true,
+      "detail": "https://api.heigit.org/openrouteservice"
+    },
+    {
+      "name": "geocoding endpoint",
+      "ok": true,
+      "detail": "https://api.heigit.org/pelias"
+    },
+    {
+      "name": "waypoints limit",
+      "ok": true,
+      "detail": 50
+    },
+    {
+      "name": "directions km limit",
+      "ok": true,
+      "detail": 6000
+    },
+    {
+      "name": "alternative routes limit",
+      "ok": true,
+      "detail": 3
+    },
+    {
+      "name": "matrix combinations",
+      "ok": true,
+      "detail": 3500
+    },
+    {
+      "name": "HGV endpoint",
+      "ok": true,
+      "detail": "https://api.heigit.org/openrouteservice/v2/directions/driving-hgv/geojson"
+    },
+    {
+      "name": "HGV restrictions",
+      "ok": true,
+      "detail": "{\"length\":12,\"width\":2.5,\"height\":3.2,\"weight\":3500,\"axleload\":1800}"
+    },
+    {
+      "name": "GeoJSON accept",
+      "ok": true,
+      "detail": "application/geo+json, application/json"
+    },
+    {
+      "name": "POI batching max 5 categories",
+      "ok": true,
+      "detail": 2
+    },
+    {
+      "name": "POI batch sizes",
+      "ok": true,
+      "detail": [
+        5,
+        1
+      ]
+    }
+  ]
+}
